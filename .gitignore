@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+.idea/
+
+*.log
+*.tmp
+
+dist/*
+!dist/DreamFrog-M5StickS3-final.bin
+!dist/DreamFrog-M5StickS3-M5Burner-exported-8MB.bin
